@@ -155,19 +155,19 @@ DashboardFrame (Swing)                ← Prédiction temps réel + confiance + 
 
 ##  Fonctionnalités Avancées
 
-### 🎯 Prédiction en Temps Réel
+###  Prédiction en Temps Réel
 Un `javax.swing.Timer` déclenche une prédiction toutes les **300ms** pendant le dessin — pas besoin de cliquer sur "Prédire".
 
-### 📊 Score de Confiance
+###  Score de Confiance
 Basé sur `distributionForInstance()` de Weka — affiche `p(trois)` et `p(cinq)` sous forme de barres de progression animées avec pourcentage exact.
 
-### 🔢 Matrice de Confusion
+###  Matrice de Confusion
 Affichée dans le tableau de bord, issue de la validation croisée. Se met à jour automatiquement lors du changement de modèle dans le dropdown.
 
-### 💾 Sauvegarde PNG
+###  Sauvegarde PNG
 Le dessin courant est exporté via `ImageConverter.textToImage()` avec un nom horodaté (`digit_<timestamp>.png`).
 
-### 🖌️ Pinceau Gaussien Lissé
+###  Pinceau Gaussien Lissé
 Noyau gaussien 5×5 avec interpolation entre les points — les traits ressemblent aux vrais chiffres MNIST ce qui améliore la précision des prédictions.
 
 ---
