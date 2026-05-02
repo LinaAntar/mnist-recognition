@@ -27,7 +27,6 @@
 - [Tests Unitaires](#-tests-unitaires)
 - [Points Techniques](#-points-techniques-remarquables)
 - [Auteurs](#-auteurs)
-
 ---
 
 ## 🎬 Démonstration
